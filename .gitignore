@@ -1,5 +1,6 @@
 ### CUSTON ###
-application-local.yml
+
+!**/application-local.yml
 
 HELP.md
 target/
