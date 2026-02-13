@@ -1,9 +1,0 @@
-spring:
-  application:
-    name: my-ai-agent
-  ai:
-    dashscope:
-      api-key: sk-a63cf7bd91c44712a07b58c180106e78
-      chat:
-        options:
-          model: qwen-plus
