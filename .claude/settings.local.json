@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(jar:*)",
+      "Bash(xargs:*)",
+      "Bash(while read jar)",
+      "Bash(do if jar -tf \"$jar\")",
+      "Bash(then echo \"$jar\")",
+      "Bash(break:*)",
+      "Bash(fi:*)",
+      "Bash(done:*)",
+      "Bash(javap:*)",
+      "Bash(mvn compile:*)",
+      "Bash(find:*)",
+      "Bash(mvn:*)",
+      "WebSearch",
+      "Bash(curl:*)"
+    ]
+  }
+}
